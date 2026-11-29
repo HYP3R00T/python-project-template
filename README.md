@@ -45,3 +45,25 @@ code .
 ```
 
 Then run: `Dev Containers: Reopen in Container` from the VS Code Command Palette.
+
+## Formatting and linting
+
+From the repository root, install the development tools and Git hooks:
+
+```bash
+mise install
+mise exec -- prek install
+```
+
+Use any editor. For format on save, configure it to run the repository's tools,
+such as Tombi for TOML, Ruff for Python, rumdl for Markdown, and Biome for web
+files. The tool configuration files in the repository define the shared rules.
+
+To run the same file checks as CI from the command line:
+
+```bash
+mise exec -- prek run --all-files
+```
+
+If a hook rewrites a file, review the diff, stage the updated file, and retry
+the commit. Fix any remaining diagnostics before retrying.

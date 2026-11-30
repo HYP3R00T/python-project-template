@@ -30,5 +30,3 @@ jobs:
           persist-credentials: false
       - name: Run prek checks
         uses: j178/prek-action@v2
-        with:
-          extra-args: --all-files --skip no-commit-to-branch

@@ -6,7 +6,7 @@ on:
       - master
       - main
     paths:
-      - docs/**
+      - website/**
       - .github/workflows/docs.yml
       - zensical.toml
   push:
@@ -14,7 +14,7 @@ on:
       - master
       - main
     paths:
-      - docs/**
+      - website/**
       - .github/workflows/docs.yml
       - zensical.toml
 

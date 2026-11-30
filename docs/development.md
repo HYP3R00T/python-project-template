@@ -68,4 +68,4 @@ Run `shellcheck scripts/*.sh` to lint the template's Bash scripts.
 
 Build the site locally before publishing. The documentation workflow builds the public site on qualifying pull requests and deploys to GitHub Pages on qualifying pushes to `main` or `master`. Publishing requires GitHub Pages configured to use GitHub Actions. After deployment, check the build and deploy jobs and open the published page.
 
-Zensical reads `website/`. The current workflow watches `docs/**`, so internal docs changes can trigger a public site build, while a change confined to `website/` does not trigger the workflow.
+Zensical reads `website/`. The documentation workflow watches `website/**`, the workflow definition, and the Zensical configuration.

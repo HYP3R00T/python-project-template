@@ -1,28 +1,25 @@
 ---
-icon: lucide/rocket
+hide:
+    - toc
 ---
 
-# Get started
+# Python Project Template
 
-Start a Python project with a Dev Container, repository checks, commit hooks, and a documentation workflow.
+Create a Python repository with a shared development environment, repository checks in GitHub Actions, and a documentation site you can make your own.
 
-## Why Teams Use This Template
+[Create a repository on GitHub](https://github.com/HYP3R00T/python-project-template/generate){ .md-button .md-button--primary }
+[Explore the tools](reference/index.md){ .md-button }
 
-- **Reliable setup from day one:** standardized local environments with Dev Containers, mise, and uv.
-- **Repository checks built in:** Prek runs the configured lint, formatting, and type checks on applicable files.
-- **Cleaner collaboration:** commit hooks and commit conventions catch issues before review.
-- **Docs included, not deferred:** setup, testing, and contribution docs are already structured.
-- **Local-to-CI consistency:** the commands contributors run locally match what CI enforces.
+## Get started
 
-## What You Can Do Immediately
+1. [Create and clone your repository](get-started/create-a-project.md) from the GitHub template.
+2. [Set up your environment](get-started/development-environment.md) in the Dev Container or locally with mise.
+3. [Initialize your Python project](get-started/initialize-python.md). Choose an app, a library, a standalone script, or a workspace for multiple packages.
+4. [Make the project yours](get-started/customize-your-project.md) by updating names, links, and maintainer contacts.
 
-- **Bootstrap your repo:** create a new repository from this template and start in minutes.
-- **Run repository checks:** use the configured Prek hooks locally and in CI.
-- **Onboard contributors:** share clear setup and contribution guidance with your team.
-- **Ship with confidence:** keep changes predictable with consistent local and CI workflows.
+## Work on your project
 
-## Start Here
-
-- [Create your repository](dev/setup/from-template.md) and initialize the Python project.
-- [Set up your development environment](dev/setup/index.md) and run the repository checks.
-- [Add tests and coverage](dev/testing/index.md) once your project is ready for testing.
+- [Run repository checks](how-to/run-checks.md) before opening a pull request.
+- [Add tests](how-to/add-tests.md) and run them locally and in CI.
+- [Work with coding agents](how-to/work-with-coding-agents.md) using a reviewed design and clear acceptance checks.
+- [Write and publish your docs](how-to/publish-docs.md) with Zensical and GitHub Pages.

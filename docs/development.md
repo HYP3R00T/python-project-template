@@ -60,6 +60,7 @@ Run `shellcheck scripts/*.sh` to lint the template's Bash scripts.
 
 ## Hooks and CI
 
+- Configure hooks in [`prek.toml`](../prek.toml). The `builtin` group uses checks bundled with prek. The other groups pin tool-specific hooks to upstream revisions.
 - Install the configured pre-commit and commit-msg hooks with `prek install`. This writes local Git hooks. Commitizen checks commit messages at the commit-msg stage.
 - Run `prek run --all-files` to check tracked files. Use `prek run --files <paths>` to include untracked files, or `prek run <hook-id> --files <paths>` to select a hook. Hooks can fetch tools and rewrite files. Inspect any changes before proceeding.
 - The repository CI workflow invokes Prek across tracked files. Gitleaks is installed through mise for manual use and has no configured hook or CI invocation.

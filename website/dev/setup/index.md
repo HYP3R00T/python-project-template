@@ -18,31 +18,29 @@ The primary path is **Dev Container-first** for consistent environments across c
 3. If no prompt appears, run **Dev Containers: Reopen in Container** from Command Palette.
 4. Wait for container setup to finish.
 
-`scripts/setup.sh` runs during container creation, so the environment and dependencies are prepared automatically.
+The container setup installs the template's development tools. Follow the [project initialization steps](from-template.md#initialize-the-python-project) to create the Python manifest and manage your project's dependencies.
 
 ## Pre-commit Hooks
 
-Hooks are typically installed by setup automation. If needed, re-install manually:
+In an activated mise shell, entering the repository can install the hooks. If they are missing, install them manually:
 
 ```bash
-prek install --hook-type pre-commit --overwrite
-prek install --hook-type commit-msg --overwrite
+prek install
 ```
 
 ???+ tip "Warm up hooks"
-    Run `prek run --all-files` after hook installation. This preloads environments and avoids first-commit surprises.
+    Run `prek run --all-files` after hook installation. This can download hook environments and rewrite files. Review any changes it makes.
 
 ## Daily Commands
 
 Use these commands from the repository root:
 
 ```bash
-uv run ruff check
-uv run ruff format --check
-uv run ty check
-uv run pytest --cov --cov-report=term-missing --cov-fail-under=80
-uv run zensical build --clean
+prek run --all-files
+uvx zensical build --clean
 ```
+
+CI runs the Prek repository checks. Add a test command to your project's CI once you have [set up testing](../testing/index.md).
 
 ## Optional: Local Setup Without Dev Container
 

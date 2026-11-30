@@ -2,16 +2,20 @@
 icon: lucide/rocket
 ---
 
+<div class="home-hero" markdown="1">
+
 # Get started
 
-Ship faster with a production-ready Python repository template built for consistency, quality, and contributor onboarding.
+Start a Python project with a Dev Container, repository checks, commit hooks, and a documentation workflow.
 
-This template gives you a clean starting point with development environment setup, quality gates, testing defaults, and docs workflow already wired.
+[Start here](#start-here){ .md-button .md-button--primary }
+
+</div>
 
 ## Why Teams Use This Template
 
 - **Reliable setup from day one:** standardized local environments with Dev Containers, mise, and uv.
-- **Quality gates built in:** linting, formatting, type checks, and tests with coverage are ready immediately.
+- **Repository checks built in:** Prek runs the configured lint, formatting, and type checks on applicable files.
 - **Cleaner collaboration:** commit hooks and commit conventions catch issues before review.
 - **Docs included, not deferred:** setup, testing, and contribution docs are already structured.
 - **Local-to-CI consistency:** the commands contributors run locally match what CI enforces.
@@ -19,15 +23,16 @@ This template gives you a clean starting point with development environment setu
 ## What You Can Do Immediately
 
 - **Bootstrap your repo:** create a new repository from this template and start in minutes.
-- **Run quality checks:** execute lint, format, type-check, and test commands without extra scaffolding.
+- **Run repository checks:** use the configured Prek hooks locally and in CI.
 - **Onboard contributors:** share clear setup and contribution guidance with your team.
 - **Ship with confidence:** keep changes predictable with consistent local and CI workflows.
 
 ## Start Here
 
-- **Create your repository:** use the template workflow and get a clean project initialized.
-  [Open the guide](dev/setup/from-template.md)
-- **Set up your development environment:** follow the daily workflow for local development and hooks.
-  [Open Developer Setup](dev/setup/index.md)
-- **Explore tools and standards:** see all project dependencies, conventions, and references.
-  [Open Resources](dev/resources.md)
+<div class="home-links" markdown="1">
+
+- [Create your repository](dev/setup/from-template.md) and initialize the Python project.
+- [Set up your development environment](dev/setup/index.md) and run the repository checks.
+- [Add tests and coverage](dev/testing/index.md) once your project is ready for testing.
+
+</div>

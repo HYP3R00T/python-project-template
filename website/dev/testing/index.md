@@ -1,25 +1,25 @@
 # Testing
 
-This section documents how tests are structured, written, and run in this repository.
-The template is intentionally minimal: no committed test suite exists yet, but the
-tooling is configured and ready.
+Use this guide to add testing to a project created from the template. The template's CI runs Prek. Set up pytest and add a separate CI step once your project has tests.
 
 ## Test Types
 
-| Type | Purpose | Runs in CI |
-|---|---|---|
-| [Unit](unit-tests.md) | Test a single function or class in isolation | Yes |
-| [Integration](integration-tests.md) | Test multiple components together | Optional |
-| [Property-based](property-tests.md) | Verify invariants across many generated inputs | Optional |
-| [Optional markers](optional-markers.md) | Tests that are slow or depend on optional local setup | Optional |
+| Type | Purpose |
+| --- | --- |
+| [Unit](unit-tests.md) | Test a single function or class in isolation |
+| [Integration](integration-tests.md) | Test multiple components together |
+| [Property-based](property-tests.md) | Verify invariants across many generated inputs |
+| [Optional markers](optional-markers.md) | Group slow tests or tests that depend on optional local setup |
 
 ## Running Tests
 
-Run tests from the repository root.
+After [initializing your Python project](../setup/from-template.md#initialize-the-python-project), add the test dependencies from its root:
 
-| Command | What it runs |
-|---|---|
-| `uv run pytest --cov --cov-report=term-missing --cov-fail-under=80` | Full test run with coverage gate used by CI |
+```bash
+uv add --dev pytest pytest-cov
+```
+
+Once you have tests, run them with `uv run pytest`. To report coverage, run `uv run pytest --cov --cov-report=term-missing`. If your project adopts a minimum coverage threshold, add `--cov-fail-under` with the chosen value and use the same command in CI.
 
 ## File Layout
 

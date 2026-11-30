@@ -9,8 +9,6 @@ This guide explains how to create your own repository from this template and com
 - [Docker](https://docker.com/) installed and running
 - [Visual Studio Code](https://code.visualstudio.com)
 - [VS Code Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
-- [Mise](https://mise.jdx.dev/)
-- [uv](https://docs.astral.sh/uv/)
 
 ## Create Your Repository
 
@@ -40,41 +38,29 @@ code .
    **Dev Containers: Reopen in Container**.
 3. Wait for container setup to complete.
 
-The dev container runs project setup automatically and provides a consistent toolchain.
+The Dev Container installs the template's development tools automatically.
 
 ## Alternative: Local Setup (without Dev Container)
 
-If you are not using the dev container workflow, set up dependencies locally:
+For local development, install mise, activate it in your shell, and review the repository's mise configuration before trusting it. From the repository root, run:
 
 ```bash
+mise trust mise.toml
 mise install
-uv sync
 ```
 
-Activate the virtual environment:
+## Initialize the Python Project
 
-=== "Linux/MacOS"
-
-    ```sh
-    source ./.venv/bin/activate
-    ```
-
-=== "Windows"
-
-    ```sh
-    .venv/Scripts/Activate.ps1
-    ```
+Run `uv init` from your new repository's root to create `pyproject.toml`. Set the project metadata and Python requirement, then run `uv sync` to create the environment and lockfile. Add runtime and development dependencies as your project needs them. See the [testing guide](../testing/index.md) for pytest and coverage setup.
 
 ## Install Git Hooks
 
 ```bash
-prek install --hook-type pre-commit --overwrite
-prek install --hook-type commit-msg --overwrite
+prek install
 ```
 
 ## First Project Customization Checklist
 
-- Update project metadata in `pyproject.toml`.
 - Update docs metadata in `zensical.toml`:
     - `site_name`
     - `site_description`
@@ -82,18 +68,15 @@ prek install --hook-type commit-msg --overwrite
     - `repo_url`
     - `site_author`
 - Replace placeholder content in `README.md`.
-- Review `docs/` and remove or adapt pages that do not apply.
+- Adapt the public documentation under `website/` and the internal development guidance under `docs/` for your project.
 
 ## Verify Your Setup
 
 Run the baseline checks once after bootstrap:
 
 ```bash
-uv run ruff check
-uv run ruff format --check
-uv run ty check
-uv run pytest --cov --cov-report=term-missing --cov-fail-under=80
-uv run zensical build --clean
+prek run --all-files
+uvx zensical build --clean
 ```
 
 ## Next Steps

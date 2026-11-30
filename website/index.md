@@ -2,15 +2,9 @@
 icon: lucide/rocket
 ---
 
-<div class="home-hero" markdown="1">
-
 # Get started
 
 Start a Python project with a Dev Container, repository checks, commit hooks, and a documentation workflow.
-
-[Start here](#start-here){ .md-button .md-button--primary }
-
-</div>
 
 ## Why Teams Use This Template
 
@@ -29,10 +23,6 @@ Start a Python project with a Dev Container, repository checks, commit hooks, an
 
 ## Start Here
 
-<div class="home-links" markdown="1">
-
 - [Create your repository](dev/setup/from-template.md) and initialize the Python project.
 - [Set up your development environment](dev/setup/index.md) and run the repository checks.
 - [Add tests and coverage](dev/testing/index.md) once your project is ready for testing.
-
-</div>
